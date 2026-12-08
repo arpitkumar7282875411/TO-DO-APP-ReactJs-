@@ -1,0 +1,235 @@
+body {
+  background: #f4f4f4;
+}
+
+.app-shell {
+  width: 900px;
+  max-width: calc(100% - 30px);
+  margin: 20px auto;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.eyebrow {
+  display: none;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 22px;
+}
+
+.add-section,
+.task-section {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  margin: 0 0 10px;
+}
+
+.section-heading p {
+  display: none;
+}
+
+.todo-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr 100px;
+  gap: 10px;
+  align-items: end;
+}
+
+.form-group,
+.search-box,
+.edit-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label,
+.search-box label,
+.edit-form label {
+  margin-bottom: 4px;
+}
+
+input,
+textarea,
+button {
+  padding: 8px;
+}
+
+input,
+textarea {
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+.clear-button {
+  margin-left: 6px;
+}
+
+.task-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.search-box {
+  width: 50%;
+}
+
+.filter-buttons {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.filter-buttons button.active {
+  background: #dfeaff;
+}
+
+.todo-list {
+  display: grid;
+  gap: 8px;
+}
+
+.todo-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #fafafa;
+}
+
+.todo-card.completed {
+  background: #eef7ee;
+}
+
+.todo-main {
+  display: grid;
+  grid-template-columns: 25px 1fr auto;
+  gap: 8px;
+  align-items: start;
+}
+
+.todo-content h3 {
+  margin: 0;
+}
+
+.todo-content p {
+  margin: 4px 0;
+}
+
+.completed .todo-content h3 {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.custom-check {
+  display: inline-block;
+  color: transparent;
+}
+
+.check-label input:checked + .custom-check {
+  color: green;
+}
+
+.status-badge {
+  border: 1px solid #ccc;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+.card-actions {
+  margin-top: 8px;
+}
+
+.card-actions button {
+  margin-right: 5px;
+}
+
+.edit-form input,
+.edit-form textarea {
+  margin-bottom: 8px;
+}
+
+.message,
+.empty-state,
+.form-error {
+  margin-bottom: 10px;
+}
+
+.error-message,
+.form-error {
+  color: red;
+}
+
+.success-message {
+  color: green;
+}
+
+.empty-state {
+  border: 1px dashed #aaa;
+  padding: 25px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .todo-form {
+    grid-template-columns: 1fr;
+  }
+
+  .task-toolbar {
+    flex-direction: column;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    max-width: calc(100% - 16px);
+  }
+
+  .todo-main {
+    grid-template-columns: 25px 1fr;
+  }
+
+  .status-badge {
+    grid-column: 2;
+  }
+}
